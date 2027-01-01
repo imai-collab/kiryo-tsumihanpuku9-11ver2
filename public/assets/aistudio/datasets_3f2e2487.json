@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "1783255533773",
+    "title": "©kiryoアプリ　ひと目の詰み筋５手詰① (2026/7/5)",
+    "appTitle": "©kiryoアプリ　ひと目の詰み筋５手詰①",
+    "problems": [
+      {
+        "id": 1,
+        "title": "第1問",
+        "description": "【第309問】",
+        "initialSfen": "5S2k/7P1/6S1P/9/9/9/9/9/9 b 2r2b4g2s4n4l16p 1"
+      },
+      {
+        "id": 2,
+        "title": "第2問",
+        "description": "【第310問】",
+        "initialSfen": "7Sk/9/7R1/8P/9/9/9/9/9 b r2b4g3s4n4l17p 1"
+      },
+      {
+        "id": 3,
+        "title": "第3問",
+        "description": "【第311問】",
+        "initialSfen": "8k/6Plg/5S3/9/9/9/9/9/9 b 2G2r2bg3s4n3l17p 1"
+      },
+      {
+        "id": 4,
+        "title": "第4問",
+        "description": "【第312問】",
+        "initialSfen": "6G1k/9/7sl/9/9/9/9/9/9 b RSNr2b3g2s3n4l17p 1"
+      },
+      {
+        "id": 5,
+        "title": "第5問",
+        "description": "【第313問】",
+        "initialSfen": "8k/6S2/9/9/7L1/9/9/9/9 b P2r2b4g3s4n3l17p 1"
+      },
+      {
+        "id": 6,
+        "title": "第6問",
+        "description": "【第314問】",
+        "initialSfen": "7sk/7p1/8S/9/9/9/9/9/9 b SNP2r2b4gs3n4l16p 1"
+      },
+      {
+        "id": 7,
+        "title": "第7問",
+        "description": "【第315問】",
+        "initialSfen": "8k/9/8P/7S1/9/9/9/9/9 b 2S2r2b4gs4n4l17p 1"
+      },
+      {
+        "id": 8,
+        "title": "第8問",
+        "description": "【第316問】",
+        "initialSfen": "5B2k/9/7Pg/9/9/9/9/9/9 b SNL2rb4g3s3n3l16p 1"
+      },
+      {
+        "id": 9,
+        "title": "第9問",
+        "description": "【第317問】",
+        "initialSfen": "8k/7nB/7S1/9/9/9/9/9/9 b 2S2rb4gs3n4l18p 1"
+      },
+      {
+        "id": 10,
+        "title": "第10問",
+        "description": "【第318問】",
+        "initialSfen": "8k/9/7B1/8+P/9/9/9/9/9 b 2S2rb4g2s4n4l17p 1"
+      },
+      {
+        "id": 11,
+        "title": "第11問",
+        "description": "【第319問】",
+        "initialSfen": "6g1k/9/9/7Lp/9/9/9/9/9 b G2P2r2b2g4s4n3l15p 1"
+      },
+      {
+        "id": 12,
+        "title": "第12問",
+        "description": "【第320問】",
+        "initialSfen": "7lk/7p1/9/8P/9/9/9/9/9 b G2S2r2b3g2s4n3l16p 1"
+      },
+      {
+        "id": 13,
+        "title": "第13問",
+        "description": "【第321問】",
+        "initialSfen": "8k/7P1/9/6P2/9/9/9/9/9 b RGr2b3g4s4n4l16p 1"
+      },
+      {
+        "id": 14,
+        "title": "第14問",
+        "description": "【第322問】",
+        "initialSfen": "8k/6S2/9/9/9/9/9/9/9 b Rr2b4g3s4n4l18p 1"
+      },
+      {
+        "id": 15,
+        "title": "第15問",
+        "description": "【第323問】",
+        "initialSfen": "7lk/6P1n/9/9/9/9/9/9/9 b BN2rb4g4s2n3l17p 1"
+      },
+      {
+        "id": 16,
+        "title": "第16問",
+        "description": "【第324問】",
+        "initialSfen": "8k/7P1/8p/9/9/9/9/9/9 b BGN2rb3g4s3n4l16p 1"
+      },
+      {
+        "id": 17,
+        "title": "第17問",
+        "description": "【第325問】",
+        "initialSfen": "8k/9/7R1/8S/9/9/9/9/9 b Pr2b4g3s4n4l17p 1"
+      },
+      {
+        "id": 18,
+        "title": "第18問",
+        "description": "【第326問】",
+        "initialSfen": "8k/6L2/6PS1/9/9/9/9/9/9 b P2r2b4g3s4n3l16p 1"
+      },
+      {
+        "id": 19,
+        "title": "第19問",
+        "description": "【第327問】",
+        "initialSfen": "9/8k/7RN/9/7l1/9/9/9/9 b Sr2b4g3s3n4l17p 1"
+      },
+      {
+        "id": 20,
+        "title": "第20問",
+        "description": "【第328問】",
+        "initialSfen": "9/8k/6G2/9/9/8S/9/9/9 b SP2r2b3g2s4n4l17p 1"
+      },
+      {
+        "id": 21,
+        "title": "第21問",
+        "description": "【第329問】",
+        "initialSfen": "5R3/8k/7s1/6N2/9/9/9/9/9 b SLr2b4g2s3n3l18p 1"
+      },
+      {
+        "id": 22,
+        "title": "第22問",
+        "description": "【第330問】",
+        "initialSfen": "9/7pk/7n1/8P/9/9/9/9/9 b SNL2r2b4g3s2n3l16p 1"
+      },
+      {
+        "id": 23,
+        "title": "第23問",
+        "description": "【第331問】",
+        "initialSfen": "9/8k/7N1/8P/7L1/9/9/9/9 b S2r2b4g3s3n3l17p 1"
+      },
+      {
+        "id": 24,
+        "title": "第24問",
+        "description": "【第332問】",
+        "initialSfen": "8S/5G1Pk/7ns/9/9/9/9/9/9 b SP2r2b2gs4n4l16p 1"
+      },
+      {
+        "id": 25,
+        "title": "第25問",
+        "description": "【第333問】",
+        "initialSfen": "7G1/5l2k/9/5ppp1/9/9/9/9/9 b RBrb3g4s4n3l15p 1"
+      },
+      {
+        "id": 26,
+        "title": "第26問",
+        "description": "【第334問】",
+        "initialSfen": "9/7pk/7bN/9/9/9/9/9/9 b 2RGb3g4s3n4l17p 1"
+      },
+      {
+        "id": 27,
+        "title": "第27問",
+        "description": "【第335問】",
+        "initialSfen": "9/5P2k/9/5s2N/7N1/9/9/9/9 b Rr2b4g3s2n4l17p 1"
+      },
+      {
+        "id": 28,
+        "title": "第28問",
+        "description": "【第336問】",
+        "initialSfen": "7G1/8k/9/9/9/9/9/9/9 b RNLr2b3g4s3n3l18p 1"
+      },
+      {
+        "id": 29,
+        "title": "第29問",
+        "description": "【第337問】",
+        "initialSfen": "7p1/8k/9/7Pp/9/9/9/9/9 b RSLr2b4g3s4n3l15p 1"
+      },
+      {
+        "id": 30,
+        "title": "第30問",
+        "description": "【第338問】",
+        "initialSfen": "5+R3/6Snk/9/5R3/9/9/9/9/9 b 2b4g2s4n4l18p 1"
+      },
+      {
+        "id": 31,
+        "title": "第31問",
+        "description": "【第339問】",
+        "initialSfen": "9/6GSk/6N1l/6S2/9/9/9/9/9 b 2r2b3g2s3n4l17p 1"
+      },
+      {
+        "id": 32,
+        "title": "第32問",
+        "description": "【第340問】",
+        "initialSfen": "9/7Pk/9/7+P1/7L1/9/9/9/9 b 2r2b4g4s4n3l16p 1"
+      },
+      {
+        "id": 33,
+        "title": "第33問",
+        "description": "【第341問】",
+        "initialSfen": "9/8k/6R2/9/6B2/9/9/9/9 b rb4g4s4n4l18p 1"
+      },
+      {
+        "id": 34,
+        "title": "第34問",
+        "description": "【第342問】",
+        "initialSfen": "9/8k/7N1/8P/9/5B3/9/9/9 b 2rb4g4s3n4l17p 1"
+      },
+      {
+        "id": 35,
+        "title": "第35問",
+        "description": "【第343問】",
+        "initialSfen": "9/7Pk/9/7LG/9/9/9/9/9 b 2r2b3g4s4n3l17p 1"
+      },
+      {
+        "id": 36,
+        "title": "第36問",
+        "description": "【第344問】",
+        "initialSfen": "6n2/6pBk/7P1/9/9/9/9/9/9 b G2rb3g4s3n4l16p 1"
+      },
+      {
+        "id": 37,
+        "title": "第37問",
+        "description": "【第345問】",
+        "initialSfen": "7l1/8k/7P1/7p1/8P/9/9/9/9 b GSL2r2b3g3s4n3l14p 1"
+      },
+      {
+        "id": 38,
+        "title": "第38問",
+        "description": "【第346問】",
+        "initialSfen": "7Gg/8k/6G1s/9/9/9/9/9/9 b N2r2b2g2s3n4l18p 1"
+      },
+      {
+        "id": 39,
+        "title": "第39問",
+        "description": "【第347問】",
+        "initialSfen": "7+P1/8k/6R2/7l1/9/9/9/9/9 b Lr2b4g4s4n3l16p 1"
+      },
+      {
+        "id": 40,
+        "title": "第40問",
+        "description": "【第348問】",
+        "initialSfen": "7G1/8k/9/8p/9/9/9/9/9 b BGN2rb2g4s3n4l17p 1"
+      },
+      {
+        "id": 41,
+        "title": "第41問",
+        "description": "【第349問】",
+        "initialSfen": "9/8k/6G2/7pN/9/9/9/9/9 b L2r2b3g4s3n3l17p 1"
+      },
+      {
+        "id": 42,
+        "title": "第42問",
+        "description": "【第350問】",
+        "initialSfen": "9/6pp1/7Nk/9/8P/9/9/9/9 b GL2r2b3g4s3n3l15p 1"
+      },
+      {
+        "id": 43,
+        "title": "第43問",
+        "description": "【第351問】",
+        "initialSfen": "9/9/8k/6S2/7p1/7R1/7S1/9/9 b GPr2b3g2s4n4l16p 1"
+      },
+      {
+        "id": 44,
+        "title": "第44問",
+        "description": "【第352問】",
+        "initialSfen": "9/9/8k/6S2/7P1/9/9/9/9 b GL2r2b3g3s4n3l17p 1"
+      },
+      {
+        "id": 45,
+        "title": "第45問",
+        "description": "【第353問】",
+        "initialSfen": "8b/7p1/8k/9/8P/9/9/9/9 b GSN2rb3g3s3n4l16p 1"
+      },
+      {
+        "id": 46,
+        "title": "第46問",
+        "description": "【第354問】",
+        "initialSfen": "9/4R3b/8k/6P2/9/9/9/9/9 b GSrb3g3s4n4l17p 1"
+      },
+      {
+        "id": 47,
+        "title": "第47問",
+        "description": "【第355問】",
+        "initialSfen": "9/7s1/8k/7P1/7p1/7S1/9/9/9 b RGLr2b3g2s4n3l16p 1"
+      },
+      {
+        "id": 48,
+        "title": "第48問",
+        "description": "【第356問】",
+        "initialSfen": "9/7+P1/8k/9/7sp/9/9/9/9 b RSNr2b4g2s3n4l16p 1"
+      },
+      {
+        "id": 49,
+        "title": "第49問",
+        "description": "【第357問】",
+        "initialSfen": "7n1/9/8k/7s1/8N/9/9/9/9 b RSLr2b4g2s2n3l18p 1"
+      },
+      {
+        "id": 50,
+        "title": "第50問",
+        "description": "【第358問】",
+        "initialSfen": "9/7pr/8k/5Pp2/9/6S2/9/9/9 b RGS2b3g2s4n4l15p 1"
+      },
+      {
+        "id": 51,
+        "title": "第51問",
+        "description": "【第359問】",
+        "initialSfen": "9/6S2/8k/9/7P1/9/9/9/9 b Rr2b4g3s4n4l17p 1"
+      },
+      {
+        "id": 52,
+        "title": "第52問",
+        "description": "【第360問】",
+        "initialSfen": "9/9/7Sk/6PP1/9/6Snp/9/9/9 b NLP2r2b4g2s2n3l14p 1"
+      },
+      {
+        "id": 53,
+        "title": "第53問",
+        "description": "【第361問】",
+        "initialSfen": "9/9/8k/8N/8+b/7RN/9/9/9 b Nr2b4g4sn4l17p 1"
+      },
+      {
+        "id": 54,
+        "title": "第54問",
+        "description": "【第362問】",
+        "initialSfen": "9/8b/8k/6S1p/9/9/7N1/9/9 b SN2rb4g2s2n4l17p 1"
+      },
+      {
+        "id": 55,
+        "title": "第55問",
+        "description": "【第363問】",
+        "initialSfen": "8B/6R2/7Sk/9/9/9/7P1/9/9 b rb4g3s4n4l17p 1"
+      },
+      {
+        "id": 56,
+        "title": "第56問",
+        "description": "【第364問】",
+        "initialSfen": "9/7G1/7Pk/9/7+R1/9/9/9/9 b r2b3g4s4n4l17p 1"
+      },
+      {
+        "id": 57,
+        "title": "第57問",
+        "description": "【第365問】",
+        "initialSfen": "9/9/8k/6+P2/7gN/8P/9/9/9 b L2r2b4g4s3n3l15p 1"
+      },
+      {
+        "id": 58,
+        "title": "第58問",
+        "description": "【第366問】",
+        "initialSfen": "7k1/8P/5S2p/8B/9/9/9/9/9 b L2rb4g3s4n3l16p 1"
+      },
+      {
+        "id": 59,
+        "title": "第59問",
+        "description": "【第367問】",
+        "initialSfen": "7k1/8P/6+P2/9/9/9/9/9/9 b S2r2b4g3s4n4l16p 1"
+      },
+      {
+        "id": 60,
+        "title": "第60問",
+        "description": "【第368問】",
+        "initialSfen": "7kS/9/6P2/6p2/9/6N2/9/9/9 b SL2r2b4g2s3n3l16p 1"
+      }
+    ],
+    "timestamp": 1783255533773
+  },
+  {
+    "id": "1783255527902",
+    "title": "©kiryoアプリ　ひと目の詰み筋５手詰② (2026/7/5)",
+    "appTitle": "©kiryoアプリ　ひと目の詰み筋５手詰②",
+    "problems": [
+      {
+        "id": 1,
+        "title": "第1問",
+        "description": "【第369問】",
+        "initialSfen": "7k1/7b1/4PG2P/9/9/9/9/9/9 b SP2rb2g3s4n4l16p 1"
+      },
+      {
+        "id": 2,
+        "title": "第2問",
+        "description": "【第370問】",
+        "initialSfen": "6nk1/6p1P/7P1/9/9/9/9/9/9 b SL2r2b4g3s3n3l15p 1"
+      },
+      {
+        "id": 3,
+        "title": "第3問",
+        "description": "【第371問】",
+        "initialSfen": "7k1/5R3/9/9/9/9/9/9/9 b SNr2b4g3s3n4l18p 1"
+      },
+      {
+        "id": 4,
+        "title": "第4問",
+        "description": "【第372問】",
+        "initialSfen": "7k1/6p2/7P1/9/6P1S/9/9/9/9 b SL2r2b4g2s4n3l15p 1"
+      },
+      {
+        "id": 5,
+        "title": "第5問",
+        "description": "【第373問】",
+        "initialSfen": "7k1/6P1g/5P3/7S1/9/9/9/9/9 b Rr2b4g2s4n4l16p 1"
+      },
+      {
+        "id": 6,
+        "title": "第6問",
+        "description": "【第374問】",
+        "initialSfen": "7k1/5pp1P/9/7p1/9/9/9/9/9 b RGLr2b3g4s4n3l14p 1"
+      },
+      {
+        "id": 7,
+        "title": "第7問",
+        "description": "【第375問】",
+        "initialSfen": "7k1/9/6S2/9/9/9/9/9/9 b Rr2b4g3s4n4l18p 1"
+      },
+      {
+        "id": 8,
+        "title": "第8問",
+        "description": "【第376問】",
+        "initialSfen": "5g1k1/9/5p1S1/9/9/9/9/9/9 b RBrb3g3s4n4l17p 1"
+      },
+      {
+        "id": 9,
+        "title": "第9問",
+        "description": "【第377問】",
+        "initialSfen": "7k1/9/7N1/9/8N/9/9/9/9 b RGr2b3g4s2n4l18p 1"
+      },
+      {
+        "id": 10,
+        "title": "第10問",
+        "description": "【第378問】",
+        "initialSfen": "6Sk1/6r1p/9/9/9/9/9/9/9 b RGN2b3g3s3n4l17p 1"
+      },
+      {
+        "id": 11,
+        "title": "第11問",
+        "description": "【第379問】",
+        "initialSfen": "6Sk1/6P2/8P/6SP1/9/9/9/9/9 b 2r2b4g2s4n4l15p 1"
+      },
+      {
+        "id": 12,
+        "title": "第12問",
+        "description": "【第380問】",
+        "initialSfen": "7k1/9/5PG2/6S2/8L/9/9/9/9 b 2r2b3g3s4n3l17p 1"
+      },
+      {
+        "id": 13,
+        "title": "第13問",
+        "description": "【第381問】",
+        "initialSfen": "6gk1/8P/6B2/6P2/9/9/9/9/9 b G2rb2g4s4n4l16p 1"
+      },
+      {
+        "id": 14,
+        "title": "第14問",
+        "description": "【第382問】",
+        "initialSfen": "5+B1ks/8p/6g2/8P/9/9/9/9/9 b GP2rb3g3s4n3l15p 1"
+      },
+      {
+        "id": 15,
+        "title": "第15問",
+        "description": "【第383問】",
+        "initialSfen": "5Sln1/5G1k1/5R3/6s2/9/9/9/9/9 b GSr2b2g2s3n3l17p 1"
+      },
+      {
+        "id": 16,
+        "title": "第16問",
+        "description": "【第384問】",
+        "initialSfen": "9/5BSk1/5G3/7s1/9/9/9/9/9 b P2rb3g3s4n3l17p 1"
+      },
+      {
+        "id": 17,
+        "title": "第17問",
+        "description": "【第385問】",
+        "initialSfen": "9/6pkP/7gp/9/5N3/9/9/9/9 b RGSr2b2g3s3n4l15p 1"
+      },
+      {
+        "id": 18,
+        "title": "第18問",
+        "description": "【第386問】",
+        "initialSfen": "6g2/7k1/6p2/6S2/6G2/9/9/9/9 b SNL2r2b2g2s3n3l17p 1"
+      },
+      {
+        "id": 19,
+        "title": "第19問",
+        "description": "【第387問】",
+        "initialSfen": "9/6Pk1/5s3/7p1/8R/9/9/9/9 b BGrb3g4s4n3l16p 1"
+      },
+      {
+        "id": 20,
+        "title": "第20問",
+        "description": "【第388問】",
+        "initialSfen": "9/7kl/5BP2/9/6p1p/9/9/9/9 b S2rb4g3s4n3l15p 1"
+      },
+      {
+        "id": 21,
+        "title": "第21問",
+        "description": "【第389問】",
+        "initialSfen": "9/7k1/5S1p1/9/9/9/9/9/9 b BG2rb3g3s4n4l17p 1"
+      },
+      {
+        "id": 22,
+        "title": "第22問",
+        "description": "【第390問】",
+        "initialSfen": "8g/7k1/5g1B1/6P1P/9/9/9/9/9 b GS2rb3gs4n4l16p 1"
+      },
+      {
+        "id": 23,
+        "title": "第23問",
+        "description": "【第391問】",
+        "initialSfen": "6p2/5P1kP/7lp/9/9/9/9/9/9 b BG2rb3g4s4n3l14p 1"
+      },
+      {
+        "id": 24,
+        "title": "第24問",
+        "description": "【第392問】",
+        "initialSfen": "9/7S1/7k1/5P3/7P1/9/9/9/9 b R2Sr2b4gs4n4l16p 1"
+      },
+      {
+        "id": 25,
+        "title": "第25問",
+        "description": "【第393問】",
+        "initialSfen": "8G/5lp2/7kS/8R/9/9/9/9/9 b r2b3g3s4n3l17p 1"
+      },
+      {
+        "id": 26,
+        "title": "第26問",
+        "description": "【第394問】",
+        "initialSfen": "9/9/7kP/7B1/7+R1/9/9/9/9 b rb4g4s4n4l17p 1"
+      },
+      {
+        "id": 27,
+        "title": "第27問",
+        "description": "【第395問】",
+        "initialSfen": "4R4/9/6gkP/6pNl/9/9/9/9/9 b R2b4g3s3n3l16p 1"
+      },
+      {
+        "id": 28,
+        "title": "第28問",
+        "description": "【第396問】",
+        "initialSfen": "6R2/9/7k1/5S3/9/7p1/9/9/9 b Gr2b3g3s4n4l17p 1"
+      },
+      {
+        "id": 29,
+        "title": "第29問",
+        "description": "【第397問】",
+        "initialSfen": "9/9/5BPk1/6gp1/9/9/9/9/9 b LP2rb4g3s4n3l15p 1"
+      },
+      {
+        "id": 30,
+        "title": "第30問",
+        "description": "【第398問】",
+        "initialSfen": "9/9/5Snk1/8P/9/5S2R/9/9/9 b r2b4g2s3n4l17p 1"
+      },
+      {
+        "id": 31,
+        "title": "第31問",
+        "description": "【第399問】",
+        "initialSfen": "6+B2/9/6Sk1/9/6P2/9/9/9/9 b P2rb4g3s4n4l16p 1"
+      },
+      {
+        "id": 32,
+        "title": "第32問",
+        "description": "【第400問】",
+        "initialSfen": "6k1s/4G2n1/9/7N1/6N2/9/9/9/9 b 2r2b3g4sn3l18p 1"
+      },
+      {
+        "id": 33,
+        "title": "第33問",
+        "description": "【第401問】",
+        "initialSfen": "6k2/5P2S/7P1/5L3/4N4/9/9/9/9 b 2r2b4g3s3n3l16p 1"
+      },
+      {
+        "id": 34,
+        "title": "第34問",
+        "description": "【第402問】",
+        "initialSfen": "6k2/4R4/3P3P1/9/9/9/9/9/9 b r2b4g4s4n4l16p 1"
+      },
+      {
+        "id": 35,
+        "title": "第35問",
+        "description": "【第403問】",
+        "initialSfen": "6k2/9/5PS2/7S1/9/9/9/9/9 b 2r2b4g2s4n4l17p 1"
+      },
+      {
+        "id": 36,
+        "title": "第36問",
+        "description": "【第404問】",
+        "initialSfen": "6k2/5s1P1/5s3/5PS2/9/9/9/9/9 b Rr2b4g3s4n2l16p 1"
+      },
+      {
+        "id": 37,
+        "title": "第37問",
+        "description": "【第405問】",
+        "initialSfen": "6k2/5P3/9/6G2/9/9/9/9/9 b RSr2b3g3s4n4l17p 1"
+      },
+      {
+        "id": 38,
+        "title": "第38問",
+        "description": "【第406問】",
+        "initialSfen": "6k2/4Pp3/7P1/9/9/9/9/9/9 b GSL2r2b3g3s4n3l15p 1"
+      },
+      {
+        "id": 39,
+        "title": "第39問",
+        "description": "【第407問】",
+        "initialSfen": "3+P2k2/3R1gl2/8N/9/9/9/9/9/9 b GNLr2b3g2s2n3l17p 1"
+      },
+      {
+        "id": 40,
+        "title": "第40問",
+        "description": "【第408問】",
+        "initialSfen": "6ksp/4G4/6n+b1/8L/9/9/9/9/9 b 2GN2rbg3s2n3l17p 1"
+      },
+      {
+        "id": 41,
+        "title": "第41問",
+        "description": "【第409問】",
+        "initialSfen": "5pk2/4P3G/9/6+P2/9/9/9/9/9 b 2S2r2b3g2s4n4l15p 1"
+      },
+      {
+        "id": 42,
+        "title": "第42問",
+        "description": "【第410問】",
+        "initialSfen": "6k2/9/7P1/3S2N2/6S2/9/9/9/9 b S2r2b4gs3n4l17p 1"
+      },
+      {
+        "id": 43,
+        "title": "第43問",
+        "description": "【第411問】",
+        "initialSfen": "7R1/4nSk2/7P1/9/9/4S4/9/9/9 b r2b4g2s3n4l17p 1"
+      },
+      {
+        "id": 44,
+        "title": "第44問",
+        "description": "【第412問】",
+        "initialSfen": "6pp1/6k2/9/9/5N1N1/8B/9/9/9 b 2rb4g4s2n4l16p 1"
+      },
+      {
+        "id": 45,
+        "title": "第45問",
+        "description": "【第413問】",
+        "initialSfen": "3R5/3P1pk2/3s3P1/9/5PP2/9/9/9/9 b Gr2b3g4s4n3l13p 1"
+      },
+      {
+        "id": 46,
+        "title": "第46問",
+        "description": "【第414問】",
+        "initialSfen": "9/6k2/5P3/5S3/4B4/9/9/9/9 b 2rb4g3s4n4l17p 1"
+      },
+      {
+        "id": 47,
+        "title": "第47問",
+        "description": "【第415問】",
+        "initialSfen": "3p4r/6k2/4p4/5S3/9/9/9/9/9 b GSr2b3g2s4n4l16p 1"
+      },
+      {
+        "id": 48,
+        "title": "第48問",
+        "description": "【第416問】",
+        "initialSfen": "9/4s1k2/9/7p1/7N1/9/9/9/9 b GS2r2b3g2s3n4l17p 1"
+      },
+      {
+        "id": 49,
+        "title": "第49問",
+        "description": "【第417問】",
+        "initialSfen": "6n2/6k2/5Ppp1/9/9/9/9/9/9 b RNLr2b4g4s2n3l15p 1"
+      },
+      {
+        "id": 50,
+        "title": "第50問",
+        "description": "【第418問】",
+        "initialSfen": "6l2/6k2/9/5S1B1/9/9/9/9/9 b Lrb4g3s3n2l18p 1"
+      },
+      {
+        "id": 51,
+        "title": "第51問",
+        "description": "【第419問】",
+        "initialSfen": "4+P1p1R/6k2/5nl2/9/9/9/9/9/9 b Nr2b4g4s2n3l16p 1"
+      },
+      {
+        "id": 52,
+        "title": "第52問",
+        "description": "【第420問】",
+        "initialSfen": "8G/6k2/7N1/6G2/9/9/9/9/9 b 2S2r2b2g2s3n4l18p 1"
+      },
+      {
+        "id": 53,
+        "title": "第53問",
+        "description": "【第421問】",
+        "initialSfen": "9/4S1k2/7P1/5P1g1/6P2/9/9/9/9 b BSL2rb4gs4n3l15p 1"
+      },
+      {
+        "id": 54,
+        "title": "第54問",
+        "description": "【第422問】",
+        "initialSfen": "9/4S4/6kS1/9/9/9/9/9/9 b G2r2b3g2s4n4l18p 1"
+      },
+      {
+        "id": 55,
+        "title": "第55問",
+        "description": "【第423問】",
+        "initialSfen": "7S1/9/6k2/7l1/5P3/9/9/9/9 b RGr2b3g3s4n3l17p 1"
+      },
+      {
+        "id": 56,
+        "title": "第56問",
+        "description": "【第424問】",
+        "initialSfen": "5+P3/7g1/6k2/5Lrb1/9/9/9/9/9 b Rb3g4s4n3l17p 1"
+      },
+      {
+        "id": 57,
+        "title": "第57問",
+        "description": "【第425問】",
+        "initialSfen": "7S1/9/4G1k2/5ppp1/9/9/9/9/9 b Rr2b3g3s4n4l15p 1"
+      },
+      {
+        "id": 58,
+        "title": "第58問",
+        "description": "【第426問】",
+        "initialSfen": "4pks2/4g4/5S+P2/9/9/9/9/9/9 b P2r2b3g3s4n3l15p 1"
+      },
+      {
+        "id": 59,
+        "title": "第59問",
+        "description": "【第427問】",
+        "initialSfen": "5k3/3S2g2/6l2/9/9/9/9/9/9 b RSr2b3g2s4n3l18p 1"
+      },
+      {
+        "id": 60,
+        "title": "第60問",
+        "description": "【第428問】",
+        "initialSfen": "5k3/5pP2/4P2P1/9/9/9/9/9/9 b GS2r2b3g3s4n4l14p 1"
+      }
+    ],
+    "timestamp": 1783255527902
+  },
+  {
+    "id": "1783255522277",
+    "title": "©kiryoアプリ　ひと目の詰み筋５手詰③ (2026/7/5)",
+    "appTitle": "©kiryoアプリ　ひと目の詰み筋５手詰③",
+    "problems": [
+      {
+        "id": 2,
+        "title": "問題１",
+        "description": "【第 429 問】",
+        "initialSfen": "6k2/3s5/7+R1/9/9/9/9/9/9 b Srb4g3s4n4l18p 1"
+      },
+      {
+        "id": 3,
+        "title": "問題２",
+        "description": "【第 430 問】",
+        "initialSfen": "6k2/9/5B2R/9/9/9/9/9/9 b rb4g4s4n4l18p 1"
+      },
+      {
+        "id": 4,
+        "title": "問題３",
+        "description": "【第 431 問】",
+        "initialSfen": "5k3/9/6P2/4P4/9/9/9/9/9 b RGr2b3g4s4n4l16p 1"
+      },
+      {
+        "id": 5,
+        "title": "問題４",
+        "description": "【第 432 問】",
+        "initialSfen": "3s1kn2/9/5P1R1/7N1/4L4/9/9/9/9 b r2b4g3s2n3l17p 1"
+      },
+      {
+        "id": 6,
+        "title": "問題５",
+        "description": "【第 433 問】",
+        "initialSfen": "5k3/7R1/9/4P4/9/9/9/9/9 b Sr2b4g3s4n4l17p 1"
+      },
+      {
+        "id": 7,
+        "title": "問題６",
+        "description": "【第 434 問】",
+        "initialSfen": "3pn1R2/3l1k3/7G1/9/9/9/9/9/9 b Sr2b3g3s3n3l17p 1"
+      },
+      {
+        "id": 8,
+        "title": "問題７",
+        "description": "【第 435 問】",
+        "initialSfen": "4+P2G1/5k3/5BP2/9/9/9/9/9/9 b G2rb2g4s4n4l16p 1"
+      },
+      {
+        "id": 9,
+        "title": "問題８",
+        "description": "【第 436 問】",
+        "initialSfen": "9/4Sk3/5npP1/4ps3/9/9/9/9/9 b GS2r2b3gs3n4l15p 1"
+      },
+      {
+        "id": 10,
+        "title": "問題９",
+        "description": "【第 437 問】",
+        "initialSfen": "9/4lk3/3N3S1/5S3/9/9/9/9/9 b NP2r2b4g2s2n3l17p 1"
+      },
+      {
+        "id": 11,
+        "title": "問題１０",
+        "description": "【第 438 問】",
+        "initialSfen": "9/5n3/4Nk1G1/9/5S3/9/9/9/9 b GN2r2b2g3sn4l18p 1"
+      },
+      {
+        "id": 12,
+        "title": "問題１１",
+        "description": "【第 439 問】",
+        "initialSfen": "5S3/9/5k3/3S1pl2/7P1/9/9/9/9 b Rr2b4g2s4n3l16p 1"
+      },
+      {
+        "id": 13,
+        "title": "問題１２",
+        "description": "【第 440 問】",
+        "initialSfen": "9/3B2p2/3S1k3/9/6P2/9/9/9/9 b S2rb4g2s4n4l16p 1"
+      },
+      {
+        "id": 14,
+        "title": "問題１３",
+        "description": "【第 441 問】",
+        "initialSfen": "3S1k3/6pg1/9/9/9/9/9/9/9 b RSr2b3g2s4n4l17p 1"
+      },
+      {
+        "id": 15,
+        "title": "問題１４",
+        "description": "【第 442 問】",
+        "initialSfen": "5k3/4n4/4n1L2/4l1p2/9/9/9/9/9 b Rr2b4g4s2n2l17p 1"
+      },
+      {
+        "id": 16,
+        "title": "問題１５",
+        "description": "【第 443 問】",
+        "initialSfen": "3G1k1l1/4s4/3+B2G2/9/9/9/9/9/9 b NP2rb2g3s3n3l17p 1"
+      },
+      {
+        "id": 17,
+        "title": "問題１６",
+        "description": "【第 444 問】",
+        "initialSfen": "4k1p2/3Pl1r2/5S3/9/9/9/9/9/9 b GNPr2b3g3s3n3l15p 1"
+      },
+      {
+        "id": 18,
+        "title": "問題１７",
+        "description": "【第 445 問】",
+        "initialSfen": "3p5/4Skp1G/5n3/6P2/9/9/9/9/9 b BG2rb2g3s3n4l15p 1"
+      },
+      {
+        "id": 19,
+        "title": "問題１８",
+        "description": "【第 446 問】",
+        "initialSfen": "9/4pk1G1/9/5S3/9/5N3/9/9/9 b SN2r2b3g2s2n4l17p 1"
+      },
+      {
+        "id": 20,
+        "title": "問題１９",
+        "description": "【第 447 問】",
+        "initialSfen": "9/5S3/4PkP2/9/6R2/9/9/9/9 b GSr2b3g2s4n4l16p 1"
+      },
+      {
+        "id": 21,
+        "title": "問題２０",
+        "description": "【第 448 問】",
+        "initialSfen": "9/7B+P/9/8k/9/8P/6R2/9/9 b rb4g4s4n4l16p 1"
+      },
+      {
+        "id": 22,
+        "title": "問題２１",
+        "description": "【第 449 問】",
+        "initialSfen": "7+P1/6g2/7s1/8k/9/8P/9/9/9 b RGNrb2g4s3n4l16p 1"
+      },
+      {
+        "id": 23,
+        "title": "問題２２",
+        "description": "【第 450 問】",
+        "initialSfen": "9/9/7L1/7Bk/6G2/7n1/9/9/9 b SL2rb3g3s3n2l18p 1"
+      },
+      {
+        "id": 24,
+        "title": "問題２３",
+        "description": "【第 451 問】",
+        "initialSfen": "9/9/6RP1/7Sk/8s/7L1/9/9/9 b rb4g3s4n3l17p 1"
+      },
+      {
+        "id": 25,
+        "title": "問題２４",
+        "description": "【第 452 問】",
+        "initialSfen": "9/9/6S2/8k/8g/9/9/9/9 b Rr2b3g3s4n4l18p 1"
+      },
+      {
+        "id": 26,
+        "title": "問題２５",
+        "description": "【第 453 問】",
+        "initialSfen": "9/9/6S2/9/7Pk/7gn/9/9/9 b GL2r2b2g3s3n3l17p 1"
+      },
+      {
+        "id": 27,
+        "title": "問題２６",
+        "description": "【第 454 問】",
+        "initialSfen": "9/9/6S2/9/8k/9/8S/9/9 b GN2r2b3g2s3n4l18p 1"
+      },
+      {
+        "id": 28,
+        "title": "問題２７",
+        "description": "【第 455 問】",
+        "initialSfen": "7S1/7Sp/9/8s/8k/6P2/7P1/9/9 b GS2rb3gs4n4l15p 1"
+      },
+      {
+        "id": 29,
+        "title": "問題２８",
+        "description": "【第 456 問】",
+        "initialSfen": "9/9/9/9/8k/6S2/9/9/7S1 b GLP2r2b3g2s4n3l17p 1"
+      },
+      {
+        "id": 30,
+        "title": "問題２９",
+        "description": "【第 457 問】",
+        "initialSfen": "9/9/9/7p1/8k/7P1/9/8P/9 b RGLr2b3g4s4n3l15p 1"
+      },
+      {
+        "id": 31,
+        "title": "問題３０",
+        "description": "【第 458 問】",
+        "initialSfen": "9/9/9/9/8k/6S2/9/9/9 b GSL2r2b3g2s4n3l18p 1"
+      },
+      {
+        "id": 32,
+        "title": "問題３１",
+        "description": "【第 459 問】",
+        "initialSfen": "9/9/9/6Pp1/8k/9/7Pp/9/9 b GSL2r2b3g3s4n3l14p 1"
+      },
+      {
+        "id": 33,
+        "title": "問題３２",
+        "description": "【第 460 問】",
+        "initialSfen": "9/9/9/9/6s1k/9/8N/9/9 b RGPrb3g4s3n4l17p 1"
+      },
+      {
+        "id": 34,
+        "title": "問題３３",
+        "description": "【第 461 問】",
+        "initialSfen": "9/9/7R1/8l/8k/9/8p/6S2/9 b Pr2b4g3s3n3l16p 1"
+      },
+      {
+        "id": 35,
+        "title": "問題３４",
+        "description": "【第 462 問】",
+        "initialSfen": "9/9/9/9/8k/7Ll/9/9/9 b Rr2b4g4s4n2l18p 1"
+      },
+      {
+        "id": 36,
+        "title": "問題３５",
+        "description": "【第 463 問】",
+        "initialSfen": "9/9/9/7p1/7l1/5Sp1k/9/7+B1/9 b L2rb4g3s3n2l16p 1"
+      },
+      {
+        "id": 37,
+        "title": "問題３６",
+        "description": "【第 464 問】",
+        "initialSfen": "9/9/9/9/9/8k/7P1/7p1/9 b 2GL2r2b2g4s4n3l16p 1"
+      },
+      {
+        "id": 38,
+        "title": "問題３７",
+        "description": "【第 465 問】",
+        "initialSfen": "9/9/7R1/7+P1/9/7rk/7l1/9/9 b GL2b3g4s4n2l17p 1"
+      },
+      {
+        "id": 39,
+        "title": "問題３８",
+        "description": "【第 466 問】",
+        "initialSfen": "9/9/9/9/9/7Sk/9/9/8+B b S2rb4g2s4n4l18p 1"
+      },
+      {
+        "id": 40,
+        "title": "問題３９",
+        "description": "【第 467 問】",
+        "initialSfen": "9/9/9/7+B1/7p1/8k/9/7SP/9 b N2rb4g3s3n4l16p 1"
+      },
+      {
+        "id": 41,
+        "title": "問題４０",
+        "description": "【第 468 問】",
+        "initialSfen": "9/9/9/9/8g/8k/7L1/9/8P b 2GN2r2b2g4s3n3l17p 1"
+      },
+      {
+        "id": 42,
+        "title": "問題４１",
+        "description": "【第 469 問】",
+        "initialSfen": "9/9/9/9/6G2/8k/6n1l/9/9 b RGSr2b2g3s3n3l18p 1"
+      },
+      {
+        "id": 43,
+        "title": "問題４２",
+        "description": "【第 470 問】",
+        "initialSfen": "9/9/9/9/8S/8k/9/6s1p/9 b B2G2rb2g2s4n4l17p 1"
+      },
+      {
+        "id": 44,
+        "title": "問題４３",
+        "description": "【第 471 問】",
+        "initialSfen": "9/9/9/8n/6R1S/8k/9/6G2/9 b Sr2b3g2s3n4l18p 1"
+      },
+      {
+        "id": 45,
+        "title": "問題４４",
+        "description": "【第 472 問】",
+        "initialSfen": "9/9/9/9/7G1/8k/6N1s/9/6P2 b G2S2rb2g3s3n4l17p 1"
+      },
+      {
+        "id": 46,
+        "title": "問題４５",
+        "description": "【第 473 問】",
+        "initialSfen": "9/7S1/9/7k1/6P2/8S/9/9/9 b Rr2b4g2s4n4l17p 1"
+      },
+      {
+        "id": 47,
+        "title": "問題４６",
+        "description": "【第 474 問】",
+        "initialSfen": "9/9/5Bp2/7kP/9/7S1/9/9/9 b L2rb4g3s4n3l16p 1"
+      },
+      {
+        "id": 48,
+        "title": "問題４７",
+        "description": "【第 475 問】",
+        "initialSfen": "9/9/6n2/5gSk1/6p2/5P2P/9/9/9 b 2GS2r2bg2s3n4l15p 1"
+      },
+      {
+        "id": 49,
+        "title": "問題４８",
+        "description": "【第 476 問】",
+        "initialSfen": "9/9/7l1/7g1/7k1/4N4/6S1p/9/9 b BG2rb2g3s3n3l17p 1"
+      },
+      {
+        "id": 50,
+        "title": "問題４９",
+        "description": "【第 477 問】",
+        "initialSfen": "9/6l2/6S+B1/9/7k1/6p1p/9/6G2/9 b S2rb3g2s4n3l16p 1"
+      },
+      {
+        "id": 51,
+        "title": "問題５０",
+        "description": "【第 478 問】",
+        "initialSfen": "9/9/5R3/6s2/7k1/9/6B2/9/9 b Grb3g3s4n4l18p 1"
+      },
+      {
+        "id": 52,
+        "title": "問題５１",
+        "description": "【第 479 問】",
+        "initialSfen": "9/9/7+B1/9/7kp/9/6Pp1/9/9 b GL2rb3g4s4n3l15p 1"
+      },
+      {
+        "id": 53,
+        "title": "問題５２",
+        "description": "【第 480 問】",
+        "initialSfen": "9/9/9/9/5ps2/7k1/9/6PS1/6N2 b 2LP2r2b4g2s3n3l15p 1"
+      },
+      {
+        "id": 54,
+        "title": "問題５３",
+        "description": "【第 481 問】",
+        "initialSfen": "9/9/8R/9/9/7kP/5Pn1n/6g1g/9 b R2b2g4s2n4l16p 1"
+      },
+      {
+        "id": 55,
+        "title": "問題５４",
+        "description": "【第 482 問】",
+        "initialSfen": "9/9/9/9/6lp1/6gk1/9/6+BSP/9 b NL2rb3g3s3n2l16p 1"
+      },
+      {
+        "id": 56,
+        "title": "問題５５",
+        "description": "【第 483 問】",
+        "initialSfen": "9/9/9/9/6G2/7k1/9/7S1/9 b GP2r2b2g3s4n4l17p 1"
+      },
+      {
+        "id": 57,
+        "title": "問題５６",
+        "description": "【第 484 問】",
+        "initialSfen": "9/9/9/9/9/6Sk1/6p1p/9/5L3 b GP2r2b3g3s4n3l15p 1"
+      },
+      {
+        "id": 58,
+        "title": "問題５７",
+        "description": "【第 485 問】",
+        "initialSfen": "9/9/8G/9/6p2/7kN/9/7S1/9 b GS2r2b2g2s3n4l17p 1"
+      },
+      {
+        "id": 59,
+        "title": "問題５８",
+        "description": "【第 486 問】",
+        "initialSfen": "9/7G1/9/6kp1/9/6P2/5L3/9/9 b B2rb3g4s4n3l16p 1"
+      },
+      {
+        "id": 60,
+        "title": "問題５９",
+        "description": "【第 487 問】",
+        "initialSfen": "9/4p2R1/9/6k2/9/5P3/9/9/9 b GSr2b3g3s4n4l16p 1"
+      },
+      {
+        "id": 61,
+        "title": "問題６０",
+        "description": "【第 488 問】",
+        "initialSfen": "9/9/5R3/6k1S/9/6P2/9/9/9 b Gr2b3g3s4n4l17p 1"
+      }
+    ],
+    "timestamp": 1783255522277
+  },
+  {
+    "id": "1783255444856",
+    "title": "©kiryoアプリ　ひと目の詰み筋５手詰④ (2026/7/5)",
+    "appTitle": "©kiryoアプリ　ひと目の詰み筋５手詰④",
+    "problems": [
+      {
+        "id": 2,
+        "title": "問題１",
+        "description": "【第 489 問】",
+        "initialSfen": "9/9/5S3/9/6k1g/9/6S2/9/9 b RGr2b2g2s4n4l18p 1"
+      },
+      {
+        "id": 3,
+        "title": "問題２",
+        "description": "【第 490 問】",
+        "initialSfen": "9/9/7r1/6S2/6k2/9/9/9/7P1 b 2Gr2b2g3s4n4l17p 1"
+      },
+      {
+        "id": 4,
+        "title": "問題３",
+        "description": "【第 491 問】",
+        "initialSfen": "9/9/4p4/4lkP2/9/6S2/9/9/7L1 b BGL2rb3g3s4nl16p 1"
+      },
+      {
+        "id": 5,
+        "title": "問題４",
+        "description": "【第 492 問】",
+        "initialSfen": "9/6G2/6R2/4pk3/9/9/6G2/9/9 b 2GLr2b4s4n3l17p 1"
+      },
+      {
+        "id": 6,
+        "title": "問題５",
+        "description": "【第 493 問】",
+        "initialSfen": "5SS2/9/4r4/5kP2/9/4B4/9/9/9 b Grb3g2s4n4l17p 1"
+      },
+      {
+        "id": 7,
+        "title": "問題６",
+        "description": "【第 494 問】",
+        "initialSfen": "9/9/6P2/5k3/9/4+RSL2/9/9/9 b r2b4g3s4n3l17p 1"
+      },
+      {
+        "id": 8,
+        "title": "問題７",
+        "description": "【第 495 問】",
+        "initialSfen": "9/9/8R/5k1P1/6pp1/3G5/6P2/9/9 b Sr2b3g3s4n4l14p 1"
+      },
+      {
+        "id": 9,
+        "title": "問題８",
+        "description": "【第 496 問】",
+        "initialSfen": "9/9/9/6R2/9/4Lk3/6P2/5S3/9 b NLr2b4g3s3n2l17p 1"
+      },
+      {
+        "id": 10,
+        "title": "問題９",
+        "description": "【第 497 問】",
+        "initialSfen": "9/9/9/9/4R2R1/5k3/6p2/9/9 b NL2b4g4s3n3l17p 1"
+      },
+      {
+        "id": 11,
+        "title": "問題１０",
+        "description": "【第 498 問】",
+        "initialSfen": "9/9/9/4S4/9/5k1B1/7p1/5S2N/9 b GN2rb3g2s2n4l17p 1"
+      },
+      {
+        "id": 12,
+        "title": "問題１１",
+        "description": "【第 499 問】",
+        "initialSfen": "9/9/9/6+P2/3S1k3/9/9/5P3/9 b 2G2r2b2g3s4n4l16p 1"
+      },
+      {
+        "id": 13,
+        "title": "問題１２",
+        "description": "【第 500 問】",
+        "initialSfen": "9/9/4S4/4p4/5k1S1/9/9/5P3/9 b 3G2r2bg2s4n4l16p 1"
+      },
+      {
+        "id": 14,
+        "title": "問題１３",
+        "description": "【第 501 問】",
+        "initialSfen": "9/9/9/6PLk/7g1/9/7N1/9/9 b GNL2r2b2g4s2n2l17p 1"
+      },
+      {
+        "id": 15,
+        "title": "問題１４",
+        "description": "【第 502 問】",
+        "initialSfen": "9/9/9/9/6rp1/6k2/4G3S/9/9 b BGSrb2g2s4n4l17p 1"
+      },
+      {
+        "id": 16,
+        "title": "問題１５",
+        "description": "【第 503 問】",
+        "initialSfen": "9/9/9/7l1/7p1/8S/8k/9/9 b RGLr2b3g3s4n2l17p 1"
+      },
+      {
+        "id": 17,
+        "title": "問題１６",
+        "description": "【第 504 問】",
+        "initialSfen": "9/9/9/9/9/9/8k/8N/8S b RSr2b4g2s3n4l18p 1"
+      },
+      {
+        "id": 18,
+        "title": "問題１７",
+        "description": "【第 505 問】",
+        "initialSfen": "9/9/9/9/8G/6s2/8k/9/7P1 b 3G2r2b3s4n4l17p 1"
+      },
+      {
+        "id": 19,
+        "title": "問題１８",
+        "description": "【第 506 問】",
+        "initialSfen": "9/9/9/9/9/5nps1/7Sk/5pB2/8P b S2rb4gs3n4l15p 1"
+      },
+      {
+        "id": 20,
+        "title": "問題１９",
+        "description": "【第 507 問】",
+        "initialSfen": "9/9/9/9/9/5S3/8k/5P3/8S b GNL2r2b3g2s3n3l17p 1"
+      },
+      {
+        "id": 21,
+        "title": "問題２０",
+        "description": "【第 508 問】",
+        "initialSfen": "9/9/9/9/9/9/8k/6PN1/7P1 b 2GL2r2b2g4s3n3l16p 1"
+      },
+      {
+        "id": 22,
+        "title": "問題２１",
+        "description": "【第 509 問】",
+        "initialSfen": "9/9/9/9/9/8S/9/8k/7gN b Rr2b3g3s3n4l18p 1"
+      },
+      {
+        "id": 23,
+        "title": "問題２２",
+        "description": "【第 510 問】",
+        "initialSfen": "9/9/9/9/9/8S/6n1p/8k/6G2 b SP2r2b3g2s3n4l16p 1"
+      },
+      {
+        "id": 24,
+        "title": "問題２３",
+        "description": "【第 511 問】",
+        "initialSfen": "9/9/9/9/9/9/6B2/8k/7s1 b GL2rb3g3s4n3l18p 1"
+      },
+      {
+        "id": 25,
+        "title": "問題２４",
+        "description": "【第 512 問】",
+        "initialSfen": "9/9/9/9/7SS/9/7s1/8k/7R1 b GPr2b3gs4n4l17p 1"
+      },
+      {
+        "id": 26,
+        "title": "問題２５",
+        "description": "【第 513 問】",
+        "initialSfen": "9/9/9/7R1/9/9/9/6SPk/9 b 2Sr2b4gs4n4l17p 1"
+      },
+      {
+        "id": 27,
+        "title": "問題２６",
+        "description": "【第 514 問】",
+        "initialSfen": "9/9/9/9/7R1/9/9/6p1S/8k b 2SPr2b4gs4n4l16p 1"
+      },
+      {
+        "id": 28,
+        "title": "問題２７",
+        "description": "【第 515 問】",
+        "initialSfen": "9/9/9/9/9/7R1/8G/9/6GPk b r2b2g4s4n4l17p 1"
+      },
+      {
+        "id": 29,
+        "title": "問題２８",
+        "description": "【第 516 問】",
+        "initialSfen": "9/9/9/9/9/9/6SG1/9/8k b G2r2b2g3s4n4l18p 1"
+      },
+      {
+        "id": 30,
+        "title": "問題２９",
+        "description": "【第 517 問】",
+        "initialSfen": "9/9/9/9/9/9/8S/6R2/8k b SPr2b4g2s4n4l17p 1"
+      },
+      {
+        "id": 31,
+        "title": "問題３０",
+        "description": "【第 518 問】",
+        "initialSfen": "9/9/9/9/9/9/9/6G2/8k b RGLr2b2g4s4n3l18p 1"
+      },
+      {
+        "id": 32,
+        "title": "問題３１",
+        "description": "【第 519 問】",
+        "initialSfen": "9/9/9/9/9/9/9/6G2/7k1 b GSL2r2b2g3s4n3l18p 1"
+      },
+      {
+        "id": 33,
+        "title": "問題３２",
+        "description": "【第 520 問】",
+        "initialSfen": "9/9/9/9/9/9/9/8G/6Pk1 b GSL2r2b2g3s4n3l17p 1"
+      },
+      {
+        "id": 34,
+        "title": "問題３３",
+        "description": "【第 521 問】",
+        "initialSfen": "9/9/9/9/9/9/9/4GS1Pp/7k1 b GS2r2b2g2s4n4l16p 1"
+      },
+      {
+        "id": 35,
+        "title": "問題３４",
+        "description": "【第 522 問】",
+        "initialSfen": "9/9/9/9/9/9/6S2/9/7k1 b 2GS2r2b2g2s4n4l18p 1"
+      },
+      {
+        "id": 36,
+        "title": "問題３５",
+        "description": "【第 523 問】",
+        "initialSfen": "9/9/9/9/9/9/6PkS/4B1p2/9 b 2S2rb4gs4n4l16p 1"
+      },
+      {
+        "id": 37,
+        "title": "問題３６",
+        "description": "【第 524 問】",
+        "initialSfen": "9/9/9/9/8S/5p3/4L2k1/5R3/9 b GSr2b3g2s4n3l17p 1"
+      },
+      {
+        "id": 38,
+        "title": "問題３７",
+        "description": "【第 525 問】",
+        "initialSfen": "9/9/9/9/7S1/9/7k1/6l2/6SP1 b GN2r2b3g2s3n3l17p 1"
+      },
+      {
+        "id": 39,
+        "title": "問題３８",
+        "description": "【第 526 問】",
+        "initialSfen": "9/9/9/9/9/9/7kN/6P2/7S1 b GSL2r2b3g2s3n3l17p 1"
+      },
+      {
+        "id": 40,
+        "title": "問題３９",
+        "description": "【第 527 問】",
+        "initialSfen": "9/9/9/9/9/6ppp/7k1/9/6+B2 b SP2rb4g3s4n4l14p 1"
+      },
+      {
+        "id": 41,
+        "title": "問題４０",
+        "description": "【第 528 問】",
+        "initialSfen": "9/9/9/9/5p1P+B/5nR2/7k1/5Pl1p/9 b rb4g4s3n3l14p 1"
+      },
+      {
+        "id": 42,
+        "title": "問題４１",
+        "description": "【第 529 問】",
+        "initialSfen": "9/9/9/9/9/9/7k1/5B3/9 b RGSrb3g3s4n4l18p 1"
+      },
+      {
+        "id": 43,
+        "title": "問題４２",
+        "description": "【第 530 問】",
+        "initialSfen": "9/9/9/9/9/7pg/9/6Sk1/5+R2s b r2b3g2s4n4l17p 1"
+      },
+      {
+        "id": 44,
+        "title": "問題４３",
+        "description": "【第 531 問】",
+        "initialSfen": "9/9/9/9/9/9/5+B3/7k1/5s2L b SLP2rb4g2s4n2l17p 1"
+      },
+      {
+        "id": 45,
+        "title": "問題４４",
+        "description": "【第 532 問】",
+        "initialSfen": "9/9/9/9/9/9/9/7k1/6P1g b RGLr2b2g4s4n3l17p 1"
+      },
+      {
+        "id": 46,
+        "title": "問題４５",
+        "description": "【第 533 問】",
+        "initialSfen": "9/9/6s2/9/9/6ks1/6ps1/5L3/9 b BGS2rb3g4n3l17p 1"
+      },
+      {
+        "id": 47,
+        "title": "問題４６",
+        "description": "【第 534 問】",
+        "initialSfen": "9/9/9/9/9/6G2/8k/8N/8S b N2r2b3g3s2n4l18p 1"
+      },
+      {
+        "id": 48,
+        "title": "問題４７",
+        "description": "【第 535 問】",
+        "initialSfen": "9/9/9/9/9/5P3/6k2/6NpP/4S4 b 2G2r2b2g3s3n4l15p 1"
+      },
+      {
+        "id": 49,
+        "title": "問題４８",
+        "description": "【第 536 問】",
+        "initialSfen": "9/9/9/9/9/7p1/6k1P/4S4/6gP1 b RGLr2b2g3s4n3l15p 1"
+      },
+      {
+        "id": 50,
+        "title": "問題４９",
+        "description": "【第 537 問】",
+        "initialSfen": "9/9/9/9/9/6p2/4S1k1S/9/6Pb1 b 2SL2rb4g4n3l16p 1"
+      },
+      {
+        "id": 51,
+        "title": "問題５０",
+        "description": "【第 538 問】",
+        "initialSfen": "9/9/9/9/9/5g3/6k1+B/5P3/9 b RGLrb2g4s4n3l17p 1"
+      },
+      {
+        "id": 52,
+        "title": "問題５１",
+        "description": "【第 539 問】",
+        "initialSfen": "9/9/9/9/9/6p2/7s1/6k2/4+R4 b RBb4g3s4n4l17p 1"
+      },
+      {
+        "id": 53,
+        "title": "問題５２",
+        "description": "【第 540 問】",
+        "initialSfen": "9/9/9/9/9/9/5p1G1/3S5/6kgN b 2GS2r2b2s3n4l17p 1"
+      },
+      {
+        "id": 54,
+        "title": "問題５３",
+        "description": "【第 541 問】",
+        "initialSfen": "9/9/9/9/9/9/9/7R1/3S2k2 b GSr2b3g2s4n4l18p 1"
+      },
+      {
+        "id": 55,
+        "title": "問題５４",
+        "description": "【第 542 問】",
+        "initialSfen": "9/9/9/9/9/9/9/4B4/6k1S b 2G2rb2g3s4n4l18p 1"
+      },
+      {
+        "id": 56,
+        "title": "問題５５",
+        "description": "【第 543 問】",
+        "initialSfen": "9/9/9/9/9/5p3/7S1/9/6k1+p b RGr2b3g3s4n4l16p 1"
+      },
+      {
+        "id": 57,
+        "title": "問題５６",
+        "description": "【第 544 問】",
+        "initialSfen": "9/9/9/9/9/6G2/5k3/3pl4/8S b 2R2b3g3s4n3l17p 1"
+      },
+      {
+        "id": 58,
+        "title": "問題５７",
+        "description": "【第 545 問】",
+        "initialSfen": "9/9/9/9/9/9/3S1Sl2/7p1/5k3 b Rr2b4g2s4n3l17p 1"
+      },
+      {
+        "id": 59,
+        "title": "問題５８",
+        "description": "【第 546 問】",
+        "initialSfen": "9/9/7B1/9/5+P2B/9/4Pk3/9/9 b G2r3g4s4n4l16p 1"
+      },
+      {
+        "id": 60,
+        "title": "問題５９",
+        "description": "【第 547 問】",
+        "initialSfen": "9/9/9/9/9/6n2/9/4G3s/5k3 b 2GL2r2bg3s3n3l18p 1"
+      },
+      {
+        "id": 61,
+        "title": "問題６０",
+        "description": "【第 548 問】",
+        "initialSfen": "9/9/9/9/9/3R5/4p4/4l2l1/4skP2 b BGrb3g3s4n2l16p 1"
+      }
+    ],
+    "timestamp": 1783255444866
+  }
+]

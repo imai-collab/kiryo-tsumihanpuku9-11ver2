@@ -1,0 +1,8 @@
+{
+  "name": "詰み筋反復ドリル９手11手ver2",
+  "description": "反応速度UP\nAQUOS対応\n解答手順をはずれました",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
